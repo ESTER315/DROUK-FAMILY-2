@@ -1,0 +1,13 @@
+{
+  "name": "drock-family-yemot-bridge",
+  "version": "1.0.0",
+  "description": "Bridge server connecting Yemot HaMashiach 079-4949-904 to Family Drock Game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node yemot-bridge-server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
